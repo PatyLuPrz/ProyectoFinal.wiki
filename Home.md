@@ -7,3 +7,5 @@
     3. [Metas](https://github.com/PatyLuPrz/ProyectoFinal/wiki/3.-Metas)
     4. [Problemática](https://github.com/PatyLuPrz/ProyectoFinal/wiki/4.-Problematica)
     5. [Solución](https://github.com/PatyLuPrz/ProyectoFinal/wiki/5.-Solucion)
+    6. [Cronograma de Actividades](https://github.com/PatyLuPrz/ProyectoFinal/wiki/6.-Cronograma-de-Actividades)
+
