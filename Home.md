@@ -10,7 +10,7 @@
     5. [Solución](https://github.com/PatyLuPrz/ProyectoFinal/wiki/06.-Solución)
     6. [Cronograma de Actividades](https://github.com/PatyLuPrz/ProyectoFinal/wiki/07.-Cronograma-de-Actividades)
     7. [Estudio de factibilidad](https://github.com/PatyLuPrz/ProyectoFinal/wiki/08.-Estudio-de-factibilidad)
-    8. [Análisis costo - beneficio](https://github.com/PatyLuPrz/ProyectoFinal/wiki/09.-Análisis-costo-beneficio)
+    8. [Análisis costo - beneficio](https://github.com/PatyLuPrz/ProyectoFinal/wiki/09.-An%C3%A1lisis-costo---beneficio)
     8. [Funciones y descripción](https://github.com/PatyLuPrz/ProyectoFinal/wiki/10.-Funciones-y-descripción)
 3. Reportes Individuales
    1. [Luis Norberto Paloma Rodriguez](https://github.com/PatyLuPrz/ProyectoFinal/wiki/11.-Reporte-Norberto-Paloma-R)
