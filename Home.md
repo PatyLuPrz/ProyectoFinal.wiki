@@ -10,7 +10,7 @@
     5. [Solución](https://github.com/PatyLuPrz/ProyectoFinal/wiki/6.-Solución)
     6. [Cronograma de Actividades](https://github.com/PatyLuPrz/ProyectoFinal/wiki/7.-Cronograma-de-Actividades)
     7. [Estudio de factibilidad](https://github.com/PatyLuPrz/ProyectoFinal/wiki/8.-Estudio-de-factibilidad)
-    8. [Funciones y descripción]()
+    8. [Funciones y descripción](https://github.com/PatyLuPrz/ProyectoFinal/wiki/10.-Funciones-y-descripción)
 3. Reportes Individuales
    1. Luis Norberto Paloma Rodriguez
         1. Actividades asignadas
